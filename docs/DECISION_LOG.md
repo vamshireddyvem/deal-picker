@@ -2,7 +2,9 @@
 
 ## The user and the problem, in my own words
 
-> TODO (Vamshi): write 2 or 3 sentences yourself. Who is Maya, and what does a good 10 minutes look like for her?
+Maya buys houses, some to fix and resell and some to rent out. About 40 listings land in her inbox every week, and she looks at them between meetings, often on her phone. She doesn't need more data. She needs to know where to look first and whether she can believe the numbers.
+
+A good 10 minutes means she opens the app, sees the strongest deals at the top, checks why they're there, and leaves with 3 picks she could explain to a partner.
 
 ## Five decisions I made
 

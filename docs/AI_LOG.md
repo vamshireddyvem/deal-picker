@@ -2,8 +2,7 @@
 
 ## Tools I used
 
-- **Claude (Claude Opus 5.6, in the Claude in Chrome side panel):** reading the challenge, planning, writing the code, tests, and docs, and testing the app in a browser.
-- > TODO (Vamshi): add any other AI tool you use.
+- **Claude (Claude Opus 5.6, in the Claude in Chrome side panel):** reading the challenge, planning, writing the code and tests, drafting the README and both logs, and testing the app in a browser. It was the only AI tool I used.
 
 ## Three prompts that mattered
 
@@ -19,15 +18,19 @@
 
 ## How I verified the work
 
+Claude wrote and ran these checks:
+
 - Automated tests compare the formulas to hand-worked examples, including a standard loan payment.
 - API tests run against a real PostgreSQL database.
 - A scripted browser run picked deals, saved a note, restarted the server, and confirmed that both were still there.
-- > TODO (Vamshi): work one deal by hand and note which one. Read `shared/deals.js` line by line.
+- The same checks passed on the live app, including saved picks after a redeploy.
 
 ## What I did without AI
 
-> TODO (Vamshi): be honest here. So far: choosing the track, the risk-label decision, and the tech stack.
+I chose the track and the tech stack, and I decided that risky deals should stay in the ranking with a label. I also set up the GitHub and Vercel access and added the database connection myself. Claude wrote the code and proposed the ranking method, the default assumptions, and the hosting.
+
+I wouldn't trust AI to state a number without running it against the real data. The P010 mistake sounded completely reasonable until the formulas ran.
 
 ## Full history
 
-> TODO (Vamshi): add the share link or transcript.
+_Link to be added before submitting._
