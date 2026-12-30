@@ -37,12 +37,12 @@
 ## What broke
 
 - The first deal sat below the filters on a phone. Filters now start closed on small screens, and assumptions moved below the list.
-- > TODO: add anything that breaks during deployment.
+- The first push to GitHub was refused because the Claude GitHub App didn't cover the new repo. Installing it for this repo fixed it.
+- The first Vercel deploy worked. I checked it by loading the listings, saving a pick and a note, reloading, finding the row in Neon, and sending bad input.
 
 ## Hosting and cost
 
-The plan is $0 a month on the Vercel and Neon free tiers. If 1,000 people used it tomorrow, database connections would likely be the first limit, so the deployed app should use Neon's pooled connection string.
-> TODO: confirm after deploying.
+The app runs on Vercel's free Hobby plan with a Neon PostgreSQL database, so it costs $0 a month at this scale. If 1,000 people used it tomorrow, database connections or the free-tier limits would likely be the first problem. Using Neon's pooled connection string helps with the first.
 
 ## If I had one more week
 

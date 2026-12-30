@@ -2,7 +2,7 @@
 
 Helps Maya, a real estate investor, pick the 3 listings worth a closer look in under 10 minutes, and see why.
 
-**Live URL:** _add after deploying_
+**Live URL:** https://deal-picker.vercel.app
 **Track:** 1. Investor Marketplace
 **Video walkthrough:** _add after recording_
 
