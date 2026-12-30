@@ -4,7 +4,7 @@ Helps Maya, a real estate investor, pick the 3 listings worth a closer look in u
 
 **Live URL:** https://deal-picker.vercel.app
 **Track:** 1. Investor Marketplace
-**Video walkthrough:** _add after recording_
+**Video walkthrough:** https://drive.google.com/file/d/1mmMpJn-G5lpFejunDQUpwmnEyyHY8UvA/view?usp=sharing
 
 ## The problem
 
