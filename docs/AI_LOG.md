@@ -2,7 +2,7 @@
 
 ## Tools I used
 
-- **Claude (Claude Opus 5.6, in the Claude in Chrome side panel):** reading the challenge, planning, writing the code and tests, drafting the README and both logs, and testing the app in a browser. It was the only AI tool I used.
+- **Claude (Claude Opus 5.6, in the Claude in Chrome side panel):** reading the challenge, planning, writing the code and tests, drafting the README, both logs, and the video script, shortening the pauses in the video, and testing the app in a browser. It was the only AI tool I used.
 
 ## Three prompts that mattered
 
@@ -33,4 +33,6 @@ I wouldn't trust AI to state a number without running it against the real data. 
 
 ## Full history
 
-_Link to be added before submitting._
+[Full Claude chat for this project](https://claude.ai/share/f98937cb-ab15-40ba-b3f1-96668827194d)
+
+For a short version, see [prompts, tasks, and commands](PROMPTS.md).
